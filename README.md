@@ -62,6 +62,11 @@
 
 **An advanced web application that uses AI to analyze your emotions and provide contextually relevant Quranic verses, authentic supplications, and personalized support messages.**
 
+----
+
+https://github.com/user-attachments/assets/a5d26e6f-3b1e-446b-a6e3-68e3ae19d29d
+
+
 ---
 
 ## ✨ Features

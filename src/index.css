@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    /* @apply font-['Cairo'] antialiased; */
+    font-family: "Scheherazade New", serif;
+  }
+}
+
+@layer components {
+  .verse-text {
+    @apply font-['Amiri'] text-3xl leading-[3rem] font-bold;
+  }
+
+  .dua-text {
+    @apply font-['Amiri'] text-2xl leading-relaxed font-semibold;
+  }
+}
